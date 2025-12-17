@@ -1,0 +1,27 @@
+{
+  "name": "json_to_toon_output",
+  "version": "1.0.0",
+  "description": "JSON: General-purpose, deep nesting, machine-friendly.",
+  "main": "fficient, cost-saving.",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amitec9/JSON_TO_TOON_OUTPUT.git"
+  },
+  "keywords": [
+    "toon"
+  ],
+  "author": "Amit kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/amitec9/JSON_TO_TOON_OUTPUT/issues"
+  },
+  "homepage": "https://github.com/amitec9/JSON_TO_TOON_OUTPUT#readme",
+  "dependencies": {
+    "@toon-format/toon": "^2.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
